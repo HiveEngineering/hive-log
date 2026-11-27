@@ -1,8 +1,8 @@
 // Hive-Log service worker: keeps the app available offline.
-const CACHE = 'fieldlog-v0.13.0';
+const CACHE = 'fieldlog-v0.13.2';
 const TILES = 'fieldlog-map-tiles'; // NRCan base map tiles already viewed, kept for use offline (trimmed)
 const SAVED = 'fieldlog-map-saved'; // base maps downloaded on purpose for a site (never trimmed)
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './hivelog-config.json', './fieldlog-3d.js', './vendor/supabase.js'];
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png', './favicon-32.png', './hivelog-config.json', './fieldlog-3d.js', './vendor/supabase.js'];
 // Add files one by one so a missing optional file (fieldlog-config.json) doesn't block installation.
 // Each file is fetched with a one-off ?v= query and cache: 'reload', so neither the browser's cache nor GitHub's CDN
 // (which keeps files for up to 10 minutes after an upload) can hand the new version an old copy of the page.
