@@ -1,5 +1,5 @@
 // Hive-Log service worker: keeps the app available offline.
-const CACHE = 'fieldlog-v0.13.3';
+const CACHE = 'fieldlog-v0.13.4';
 const TILES = 'fieldlog-map-tiles'; // NRCan base map tiles already viewed, kept for use offline (trimmed)
 const SAVED = 'fieldlog-map-saved'; // base maps downloaded on purpose for a site (never trimmed)
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png', './favicon-32.png', './hivelog-config.json', './fieldlog-3d.js', './vendor/supabase.js'];
